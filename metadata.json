@@ -1,0 +1,6 @@
+{
+  "name": "Divya Yatra",
+  "description": "Embark on a sacred journey through the soul of Bharat. Spiritual pilgrimage planning redefined by intelligent technology and ancient wisdom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
